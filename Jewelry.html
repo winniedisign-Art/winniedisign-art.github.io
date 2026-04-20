@@ -1,0 +1,1774 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>拾光藏玉 - 為女性收藏時間與光的東方設計珠寶</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@300;400;500;600;700&family=Ma+Shan+Zheng&family=ZCOOL+XiaoWei&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --main-bg: #EADFD6;
+            --cream-white: #F5F1EC;
+            --warm-gray: #D8D2CB;
+            --deep-brown: #3E3128;
+            --matte-gold: #C6A87D;
+            --text-light: #8B7D73;
+            --accent-color: #C6A87D;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Serif TC', serif;
+            background-color: var(--main-bg);
+            color: var(--deep-brown);
+            line-height: 1.8;
+            overflow-x: hidden;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 1000;
+            background: rgba(245, 241, 236, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1.5rem 5%;
+            border-bottom: 1px solid rgba(198, 168, 125, 0.2);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-family: 'ZCOOL XiaoWei', serif;
+            font-size: 2rem;
+            color: var(--matte-gold);
+            letter-spacing: 4px;
+            font-weight: 600;
+        }
+
+        .logo-sub {
+            font-size: 0.75rem;
+            letter-spacing: 6px;
+            color: var(--text-light);
+            display: block;
+            margin-top: -5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2.5rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--deep-brown);
+            text-decoration: none;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background: var(--matte-gold);
+            transition: width 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--matte-gold);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-icons {
+            display: flex;
+            gap: 1.5rem;
+            align-items: center;
+        }
+
+        .icon-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            position: relative;
+            padding: 0.5rem;
+            transition: transform 0.3s ease;
+            color: var(--deep-brown);
+        }
+
+        .icon-btn:hover {
+            transform: scale(1.1);
+            color: var(--matte-gold);
+        }
+
+        .cart-count {
+            position: absolute;
+            top: 0;
+            right: 0;
+            background: var(--matte-gold);
+            color: white;
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.7rem;
+            font-weight: 600;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--main-bg);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: 
+                radial-gradient(circle at 20% 50%, rgba(198, 168, 125, 0.08) 0%, transparent 50%),
+                radial-gradient(circle at 80% 80%, rgba(198, 168, 125, 0.06) 0%, transparent 50%);
+            animation: breathe 8s ease-in-out infinite;
+        }
+
+        @keyframes breathe {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 0.6; }
+        }
+
+        .hero-content {
+            text-align: center;
+            position: relative;
+            z-index: 10;
+            animation: fadeInUp 1.2s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero-title {
+            font-family: 'ZCOOL XiaoWei', serif;
+            font-size: 5rem;
+            color: var(--matte-gold);
+            margin-bottom: 1rem;
+            letter-spacing: 8px;
+            font-weight: 600;
+        }
+
+        .hero-slogan {
+            font-size: 1.5rem;
+            color: var(--text-light);
+            letter-spacing: 8px;
+            margin-bottom: 3rem;
+            font-weight: 300;
+        }
+
+        .hero-description {
+            font-size: 1.1rem;
+            color: var(--deep-brown);
+            max-width: 600px;
+            margin: 0 auto 3rem;
+            line-height: 2;
+            letter-spacing: 2px;
+        }
+
+        .cta-button {
+            display: inline-block;
+            padding: 1rem 3rem;
+            background: transparent;
+            color: var(--matte-gold);
+            border: 2px solid var(--matte-gold);
+            text-decoration: none;
+            letter-spacing: 3px;
+            font-size: 1rem;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: var(--matte-gold);
+            transition: left 0.4s ease;
+            z-index: -1;
+        }
+
+        .cta-button:hover::before {
+            left: 0;
+        }
+
+        .cta-button:hover {
+            color: white;
+        }
+
+        /* Section Styling */
+        section {
+            padding: 6rem 5%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-title {
+            font-family: 'ZCOOL XiaoWei', serif;
+            font-size: 3rem;
+            color: var(--matte-gold);
+            margin-bottom: 1rem;
+            letter-spacing: 6px;
+        }
+
+        .section-subtitle {
+            font-size: 1rem;
+            color: var(--text-light);
+            letter-spacing: 3px;
+        }
+
+        /* Collections Grid */
+        .collections-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .collection-card {
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            transition: all 0.5s ease;
+            background: var(--cream-white);
+            border: 1px solid rgba(198, 168, 125, 0.2);
+        }
+
+        .collection-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 40px rgba(198, 168, 125, 0.2);
+        }
+
+        .collection-image {
+            width: 100%;
+            height: 400px;
+            overflow: hidden;
+            position: relative;
+            background: var(--warm-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .collection-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.6s ease;
+        }
+
+        .collection-card:hover .collection-image img {
+            transform: scale(1.08);
+        }
+
+        .collection-info {
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .collection-name {
+            font-family: 'ZCOOL XiaoWei', serif;
+            font-size: 1.8rem;
+            color: var(--matte-gold);
+            margin-bottom: 0.5rem;
+            letter-spacing: 3px;
+        }
+
+        .collection-desc {
+            font-size: 0.95rem;
+            color: var(--text-light);
+            letter-spacing: 1px;
+        }
+
+        /* Products Grid */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+            gap: 2.5rem;
+            margin-top: 3rem;
+        }
+
+        .product-card {
+            background: var(--cream-white);
+            border: 1px solid rgba(198, 168, 125, 0.2);
+            overflow: hidden;
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 35px rgba(198, 168, 125, 0.2);
+        }
+
+        .product-image {
+            width: 100%;
+            height: 350px;
+            overflow: hidden;
+            background: var(--warm-gray);
+            position: relative;
+            cursor: zoom-in;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .product-card:hover .product-image img {
+            transform: scale(1.05);
+        }
+
+        .product-image .placeholder {
+            font-size: 4rem;
+            color: var(--text-light);
+        }
+
+        /* Image Management Buttons */
+        .image-actions {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            display: flex;
+            gap: 0.5rem;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .product-card:hover .image-actions {
+            opacity: 1;
+        }
+
+        .image-action-btn {
+            background: rgba(255, 255, 255, 0.95);
+            border: 1px solid var(--matte-gold);
+            color: var(--matte-gold);
+            padding: 0.5rem;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            transition: all 0.3s ease;
+        }
+
+        .image-action-btn:hover {
+            background: var(--matte-gold);
+            color: white;
+        }
+
+        /* Magnifier Lens Effect */
+        .magnifier-lens {
+            position: absolute;
+            width: 150px;
+            height: 150px;
+            border: 2px solid var(--matte-gold);
+            border-radius: 50%;
+            background-repeat: no-repeat;
+            background-color: rgba(255, 255, 255, 0.3);
+            pointer-events: none;
+            opacity: 0;
+            transition: opacity 0.2s ease;
+            box-shadow: 0 4px 15px rgba(198, 168, 125, 0.4);
+        }
+
+        .product-image:hover .magnifier-lens {
+            opacity: 1;
+        }
+
+        .product-info {
+            padding: 1.5rem;
+        }
+
+        .product-name {
+            font-family: 'ZCOOL XiaoWei', serif;
+            font-size: 1.3rem;
+            color: var(--deep-brown);
+            margin-bottom: 0.5rem;
+            letter-spacing: 2px;
+        }
+
+        .product-desc {
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 1rem;
+            letter-spacing: 1px;
+        }
+
+        .product-price-section {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .product-price {
+            font-size: 1.5rem;
+            color: var(--matte-gold);
+            font-weight: 600;
+        }
+
+        .edit-price-btn {
+            background: transparent;
+            border: 1px solid var(--matte-gold);
+            color: var(--matte-gold);
+            padding: 0.3rem 0.8rem;
+            font-size: 0.8rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 1px;
+        }
+
+        .edit-price-btn:hover {
+            background: var(--matte-gold);
+            color: white;
+        }
+
+        .add-to-cart {
+            width: 100%;
+            padding: 1rem;
+            background: transparent;
+            color: var(--matte-gold);
+            border: 1px solid var(--matte-gold);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            letter-spacing: 2px;
+            font-family: 'Noto Serif TC', serif;
+            font-size: 0.95rem;
+        }
+
+        .add-to-cart:hover {
+            background: var(--matte-gold);
+            color: white;
+        }
+
+        /* About Section */
+        .about {
+            background: var(--cream-white);
+        }
+
+        .about-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .about-content p {
+            font-size: 1.15rem;
+            line-height: 2.2;
+            color: var(--deep-brown);
+            margin-bottom: 2rem;
+            letter-spacing: 1.5px;
+            text-indent: 2em;
+        }
+
+        /* Appointment Section */
+        .appointment-form {
+            max-width: 700px;
+            margin: 0 auto;
+            background: var(--cream-white);
+            padding: 3rem;
+            border: 1px solid rgba(198, 168, 125, 0.2);
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--matte-gold);
+            letter-spacing: 1.5px;
+            font-size: 0.95rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1rem;
+            background: var(--main-bg);
+            border: 1px solid rgba(198, 168, 125, 0.3);
+            color: var(--deep-brown);
+            font-family: 'Noto Serif TC', serif;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--matte-gold);
+            background: var(--cream-white);
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: var(--matte-gold);
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-family: 'ZCOOL XiaoWei', serif;
+            font-size: 1.1rem;
+            letter-spacing: 3px;
+            transition: all 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background: #B8976A;
+            transform: translateY(-2px);
+        }
+
+        /* Contact */
+        .contact {
+            background: var(--warm-gray);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 3rem;
+            text-align: center;
+        }
+
+        .contact-item h3 {
+            font-family: 'ZCOOL XiaoWei', serif;
+            color: var(--matte-gold);
+            margin-bottom: 1rem;
+            font-size: 1.3rem;
+            letter-spacing: 2px;
+        }
+
+        .contact-item p {
+            color: var(--deep-brown);
+            line-height: 2;
+            letter-spacing: 1px;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--deep-brown);
+            padding: 3rem 5%;
+            text-align: center;
+        }
+
+        footer p {
+            color: var(--warm-gray);
+            letter-spacing: 2px;
+        }
+
+        /* Shopping Cart Modal */
+        .cart-modal {
+            position: fixed;
+            top: 0;
+            right: -500px;
+            width: 480px;
+            height: 100vh;
+            background: var(--cream-white);
+            z-index: 2000;
+            box-shadow: -5px 0 30px rgba(0,0,0,0.2);
+            transition: right 0.4s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .cart-modal.active {
+            right: 0;
+        }
+
+        .cart-header {
+            padding: 2rem;
+            border-bottom: 1px solid rgba(198, 168, 125, 0.3);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .cart-header h2 {
+            font-family: 'ZCOOL XiaoWei', serif;
+            color: var(--matte-gold);
+            letter-spacing: 3px;
+        }
+
+        .close-cart {
+            background: none;
+            border: none;
+            font-size: 1.8rem;
+            cursor: pointer;
+            color: var(--deep-brown);
+            transition: color 0.3s ease;
+        }
+
+        .close-cart:hover {
+            color: var(--matte-gold);
+        }
+
+        .cart-items {
+            flex: 1;
+            padding: 2rem;
+            overflow-y: auto;
+        }
+
+        .cart-item {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            padding-bottom: 2rem;
+            border-bottom: 1px solid rgba(198, 168, 125, 0.2);
+        }
+
+        .cart-item-image {
+            width: 100px;
+            height: 100px;
+            overflow: hidden;
+            background: var(--warm-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .cart-item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .cart-item-info {
+            flex: 1;
+        }
+
+        .cart-item-name {
+            color: var(--deep-brown);
+            margin-bottom: 0.5rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .cart-item-price {
+            color: var(--matte-gold);
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .remove-item {
+            background: none;
+            border: none;
+            color: var(--text-light);
+            cursor: pointer;
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+            transition: color 0.3s ease;
+        }
+
+        .remove-item:hover {
+            color: #c74444;
+        }
+
+        .cart-footer {
+            padding: 2rem;
+            background: var(--main-bg);
+            border-top: 1px solid rgba(198, 168, 125, 0.3);
+        }
+
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1.5rem;
+            font-size: 1.4rem;
+            font-weight: 600;
+            color: var(--deep-brown);
+        }
+
+        .cart-total span:last-child {
+            color: var(--matte-gold);
+        }
+
+        .checkout-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: var(--matte-gold);
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-family: 'ZCOOL XiaoWei', serif;
+            font-size: 1.1rem;
+            letter-spacing: 3px;
+            transition: all 0.3s ease;
+        }
+
+        .checkout-btn:hover {
+            background: #B8976A;
+        }
+
+        /* Payment Modal */
+        .payment-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.7);
+            z-index: 3000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .payment-modal.active {
+            display: flex;
+        }
+
+        .payment-content {
+            background: var(--cream-white);
+            padding: 3rem;
+            max-width: 500px;
+            width: 90%;
+            position: relative;
+            border-radius: 8px;
+        }
+
+        .payment-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 2rem;
+        }
+
+        .payment-header h2 {
+            font-family: 'ZCOOL XiaoWei', serif;
+            color: var(--matte-gold);
+            letter-spacing: 3px;
+        }
+
+        .close-payment {
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--deep-brown);
+        }
+
+        .card-input {
+            margin-bottom: 1.5rem;
+        }
+
+        .card-input label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--matte-gold);
+            letter-spacing: 1px;
+        }
+
+        .card-input input {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid rgba(198, 168, 125, 0.3);
+            font-size: 1rem;
+            font-family: 'Noto Serif TC', serif;
+        }
+
+        .card-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        .pay-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: var(--matte-gold);
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-family: 'ZCOOL XiaoWei', serif;
+            font-size: 1.1rem;
+            letter-spacing: 3px;
+            margin-top: 1rem;
+            transition: all 0.3s ease;
+        }
+
+        .pay-btn:hover {
+            background: #B8976A;
+        }
+
+        /* Price Edit Modal */
+        .price-edit-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.7);
+            z-index: 3000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .price-edit-modal.active {
+            display: flex;
+        }
+
+        .price-edit-content {
+            background: var(--cream-white);
+            padding: 2.5rem;
+            max-width: 400px;
+            width: 90%;
+        }
+
+        .price-edit-content h3 {
+            font-family: 'ZCOOL XiaoWei', serif;
+            color: var(--matte-gold);
+            margin-bottom: 1.5rem;
+            letter-spacing: 2px;
+        }
+
+        .price-input-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .price-input-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            color: var(--deep-brown);
+        }
+
+        .price-input-group input {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid rgba(198, 168, 125, 0.3);
+            font-size: 1.2rem;
+            font-family: 'Noto Serif TC', serif;
+        }
+
+        .price-edit-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .price-edit-buttons button {
+            flex: 1;
+            padding: 1rem;
+            border: none;
+            cursor: pointer;
+            font-family: 'Noto Serif TC', serif;
+            letter-spacing: 2px;
+            transition: all 0.3s ease;
+        }
+
+        .save-price-btn {
+            background: var(--matte-gold);
+            color: white;
+        }
+
+        .cancel-price-btn {
+            background: var(--warm-gray);
+            color: var(--deep-brown);
+        }
+
+        /* Image Upload Modal */
+        .image-upload-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.7);
+            z-index: 3000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .image-upload-modal.active {
+            display: flex;
+        }
+
+        .image-upload-content {
+            background: var(--cream-white);
+            padding: 3rem;
+            max-width: 500px;
+            width: 90%;
+        }
+
+        .image-upload-content h3 {
+            font-family: 'ZCOOL XiaoWei', serif;
+            color: var(--matte-gold);
+            margin-bottom: 2rem;
+            letter-spacing: 2px;
+            text-align: center;
+        }
+
+        .upload-area {
+            border: 2px dashed var(--matte-gold);
+            padding: 3rem;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-bottom: 1.5rem;
+        }
+
+        .upload-area:hover {
+            background: var(--warm-gray);
+        }
+
+        .upload-area.dragover {
+            background: var(--warm-gray);
+            border-color: var(--deep-brown);
+        }
+
+        .upload-icon {
+            font-size: 3rem;
+            color: var(--matte-gold);
+            margin-bottom: 1rem;
+        }
+
+        .upload-text {
+            color: var(--deep-brown);
+            font-size: 1rem;
+            letter-spacing: 1px;
+        }
+
+        #imageFileInput {
+            display: none;
+        }
+
+        .preview-area {
+            max-height: 300px;
+            margin-bottom: 1.5rem;
+            display: none;
+        }
+
+        .preview-area.active {
+            display: block;
+        }
+
+        .preview-area img {
+            width: 100%;
+            height: auto;
+            border: 1px solid var(--matte-gold);
+        }
+
+        .upload-buttons {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .upload-buttons button {
+            flex: 1;
+            padding: 1rem;
+            border: none;
+            cursor: pointer;
+            font-family: 'Noto Serif TC', serif;
+            letter-spacing: 2px;
+            transition: all 0.3s ease;
+        }
+
+        .confirm-upload-btn {
+            background: var(--matte-gold);
+            color: white;
+        }
+
+        .cancel-upload-btn {
+            background: var(--warm-gray);
+            color: var(--deep-brown);
+        }
+
+        /* Fade In Animation */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero-title {
+                font-size: 3rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .collections-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .products-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cart-modal {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">
+                拾光藏玉
+                <span class="logo-sub">SHIGUANG CANGYU</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#collections">系列作品</a></li>
+                <li><a href="#oriental">東方溫潤</a></li>
+                <li><a href="#daily">日常之光</a></li>
+                <li><a href="#about">品牌故事</a></li>
+                <li><a href="#appointment">預約鑑賞</a></li>
+                <li><a href="#contact">聯絡我們</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="icon-btn" onclick="toggleCart()">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"/>
+                        <circle cx="20" cy="21" r="1"/>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                    </svg>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">拾光藏玉</h1>
+            <p class="hero-slogan">不奪目，只久光</p>
+            <p class="hero-description">為女性收藏時間與光的東方設計珠寶</p>
+            <a href="#collections" class="cta-button">探索系列</a>
+        </div>
+    </section>
+
+    <!-- Collections -->
+    <section id="collections">
+        <div class="section-header fade-in">
+            <h2 class="section-title">典藏系列</h2>
+            <p class="section-subtitle">COLLECTIONS</p>
+        </div>
+        
+        <div class="collections-grid">
+            <div class="collection-card fade-in">
+                <div class="collection-image">
+                    <div class="placeholder">🌸</div>
+                </div>
+                <div class="collection-info">
+                    <h3 class="collection-name">江南系列</h3>
+                    <p class="collection-desc">煙雨江南，溫柔如玉</p>
+                </div>
+            </div>
+
+            <div class="collection-card fade-in">
+                <div class="collection-image">
+                    <div class="placeholder">🟢</div>
+                </div>
+                <div class="collection-info">
+                    <h3 class="collection-name">藏玉系列</h3>
+                    <p class="collection-desc">溫潤光澤，歲月留痕</p>
+                </div>
+            </div>
+
+            <div class="collection-card fade-in">
+                <div class="collection-image">
+                    <div class="placeholder">⚪</div>
+                </div>
+                <div class="collection-info">
+                    <h3 class="collection-name">滄海明珠</h3>
+                    <p class="collection-desc">柔光之中，見真我</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 東方·溫潤 Featured Section -->
+    <section id="oriental" style="background: var(--cream-white); padding: 6rem 5%;">
+        <div class="section-header fade-in">
+            <h2 class="section-title">東方 · 溫潤</h2>
+            <p class="section-subtitle">ORIENTAL ELEGANCE</p>
+        </div>
+        
+        <div class="products-grid" id="orientalProducts">
+            <!-- Products will be loaded here -->
+        </div>
+    </section>
+
+    <!-- 日常之光 Featured Section -->
+    <section id="daily" style="background: var(--main-bg); padding: 6rem 5%;">
+        <div class="section-header fade-in">
+            <h2 class="section-title">日常之光</h2>
+            <p class="section-subtitle">EVERYDAY RADIANCE</p>
+        </div>
+        
+        <div class="products-grid" id="dailyProducts">
+            <!-- Products will be loaded here -->
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <div class="section-header fade-in">
+            <h2 class="section-title">品牌故事</h2>
+            <p class="section-subtitle">OUR STORY</p>
+        </div>
+        
+        <div class="about-content fade-in">
+            <p>拾光藏玉，所做的，從來不只是珠寶。我們更在意的，是那些被時間留下的光。</p>
+            
+            <p>光不總是耀眼的。有些光，藏在日常裡，藏在歲月裡，藏在一個女人走過不同階段之後，依然願意為自己留下的溫柔之中。</p>
+            
+            <p>從溫潤的玉石，到細膩的珍珠，從輕盈的K金設計，到帶有東方意境的造型，我們以不同的材質，表達同一種氣質——克制、柔和，卻堅定。</p>
+            
+            <p>我們不追求張揚的存在感，而是讓每一件作品，在佩戴之中，慢慢成為生活的一部分。它可以陪你走進人群，也可以陪你獨處安靜時光；可以是某個重要時刻的紀念，也可以只是某一天，想為自己留下的一點光。</p>
+            
+            <p>在拾光藏玉，設計不是為了取悅目光，而是為了回應內心。我們相信，真正的成熟，不是更耀眼，而是更從容地選擇留下什麼。</p>
+            
+            <p style="text-align: center; font-weight: 600; margin-top: 3rem;">拾光藏玉，拾起時間，藏住光。</p>
+        </div>
+    </section>
+
+    <!-- Appointment -->
+    <section id="appointment">
+        <div class="section-header fade-in">
+            <h2 class="section-title">預約鑑賞</h2>
+            <p class="section-subtitle">PRIVATE VIEWING</p>
+        </div>
+        
+        <form class="appointment-form fade-in" onsubmit="handleAppointment(event)">
+            <div class="form-group">
+                <label>尊姓大名 *</label>
+                <input type="text" required placeholder="請輸入您的姓名">
+            </div>
+            
+            <div class="form-group">
+                <label>聯絡電話 *</label>
+                <input type="tel" required placeholder="請輸入您的電話">
+            </div>
+            
+            <div class="form-group">
+                <label>電子郵件 *</label>
+                <input type="email" required placeholder="請輸入您的Email">
+            </div>
+            
+            <div class="form-group">
+                <label>預約日期 *</label>
+                <input type="date" required>
+            </div>
+            
+            <div class="form-group">
+                <label>預約時段 *</label>
+                <select required>
+                    <option value="">請選擇時段</option>
+                    <option value="10:00">10:00 - 12:00</option>
+                    <option value="14:00">14:00 - 16:00</option>
+                    <option value="16:00">16:00 - 18:00</option>
+                    <option value="19:00">19:00 - 21:00</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>感興趣的系列</label>
+                <select>
+                    <option value="">請選擇系列</option>
+                    <option value="江南">江南系列</option>
+                    <option value="藏玉">藏玉系列</option>
+                    <option value="梅影">梅影系列</option>
+                    <option value="微光">微光系列</option>
+                    <option value="見光">見光系列</option>
+                    <option value="星落">星落系列</option>
+                    <option value="柔光">柔光系列</option>
+                    <option value="日常之光">日常之光</option>
+                    <option value="慢慢光">慢慢光</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label>備註說明</label>
+                <textarea rows="4" placeholder="請告訴我們您的需求或特殊要求"></textarea>
+            </div>
+            
+            <button type="submit" class="submit-btn">確認預約</button>
+        </form>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <div class="section-header fade-in">
+            <h2 class="section-title">聯絡我們</h2>
+            <p class="section-subtitle">CONTACT</p>
+        </div>
+        
+        <div class="contact-grid">
+            <div class="contact-item fade-in">
+                <h3>聯絡方式</h3>
+                <p>Email: Winnieshi816@gmail.com</p>
+            </div>
+            
+            <div class="contact-item fade-in">
+                <h3>營業時間</h3>
+                <p>週一至週日<br>11:00 - 20:00</p>
+            </div>
+            
+            <div class="contact-item fade-in">
+                <h3>品牌理念</h3>
+                <p>拾起時間<br>藏住光</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 拾光藏玉 SHIGUANG CANGYU · 版權所有</p>
+    </footer>
+
+    <!-- Shopping Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-header">
+            <h2>購物車</h2>
+            <button class="close-cart" onclick="toggleCart()">×</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <p style="text-align: center; color: var(--text-light); padding: 3rem;">購物車是空的</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>總計</span>
+                <span id="cartTotal">NT$ 0</span>
+            </div>
+            <button class="checkout-btn" onclick="openPayment()">前往結帳</button>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div class="payment-modal" id="paymentModal">
+        <div class="payment-content">
+            <div class="payment-header">
+                <h2>銀行卡支付</h2>
+                <button class="close-payment" onclick="closePayment()">×</button>
+            </div>
+            <form onsubmit="processPayment(event)">
+                <div class="card-input">
+                    <label>持卡人姓名 *</label>
+                    <input type="text" required placeholder="請輸入持卡人姓名">
+                </div>
+                <div class="card-input">
+                    <label>卡號 *</label>
+                    <input type="text" required placeholder="1234 5678 9012 3456" maxlength="19" oninput="formatCardNumber(this)">
+                </div>
+                <div class="card-row">
+                    <div class="card-input">
+                        <label>有效期限 *</label>
+                        <input type="text" required placeholder="MM/YY" maxlength="5" oninput="formatExpiry(this)">
+                    </div>
+                    <div class="card-input">
+                        <label>安全碼 *</label>
+                        <input type="text" required placeholder="CVV" maxlength="3" oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+                    </div>
+                </div>
+                <div class="card-input">
+                    <label>帳單地址 *</label>
+                    <input type="text" required placeholder="請輸入帳單地址">
+                </div>
+                <div style="text-align: center; margin: 1.5rem 0; color: var(--matte-gold); font-size: 1.3rem; font-weight: 600;" id="paymentAmount">
+                    應付金額: NT$ 0
+                </div>
+                <button type="submit" class="pay-btn">確認付款</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Price Edit Modal -->
+    <div class="price-edit-modal" id="priceEditModal">
+        <div class="price-edit-content">
+            <h3>編輯價格</h3>
+            <div class="price-input-group">
+                <label>產品名稱</label>
+                <input type="text" id="editProductName" readonly>
+            </div>
+            <div class="price-input-group">
+                <label>新價格（NT$）</label>
+                <input type="number" id="editProductPrice" min="0" step="1">
+            </div>
+            <div class="price-edit-buttons">
+                <button class="save-price-btn" onclick="savePrice()">保存</button>
+                <button class="cancel-price-btn" onclick="closePriceEdit()">取消</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Upload Modal -->
+    <div class="image-upload-modal" id="imageUploadModal">
+        <div class="image-upload-content">
+            <h3>上傳產品圖片</h3>
+            <div class="upload-area" id="uploadArea" onclick="document.getElementById('imageFileInput').click()">
+                <div class="upload-icon">📷</div>
+                <div class="upload-text">點擊或拖放圖片到此處<br><small>支持 JPG, PNG 格式</small></div>
+            </div>
+            <input type="file" id="imageFileInput" accept="image/*" onchange="handleImageSelect(event)">
+            <div class="preview-area" id="previewArea">
+                <img id="previewImage" src="" alt="預覽">
+            </div>
+            <div class="upload-buttons">
+                <button class="confirm-upload-btn" onclick="confirmImageUpload()">確認上傳</button>
+                <button class="cancel-upload-btn" onclick="closeImageUpload()">取消</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Products Database with localStorage
+        let products = JSON.parse(localStorage.getItem('shiguang_products')) || [
+            // 東方·溫潤
+            { id: 1, name: '玉蘭發簪', series: '江南', category: 'oriental', price: 99999, desc: '銀鎏金工藝，玉蘭花開', image: '' },
+            { id: 2, name: '海棠發簪', series: '江南', category: 'oriental', price: 99999, desc: '海棠花開，詩意江南', image: '' },
+            { id: 3, name: '祥雲玉耳環', series: '江南', category: 'oriental', price: 99999, desc: '祥雲繚繞，玉潤溫柔', image: '' },
+            { id: 4, name: '翡翠項鏈', series: '藏玉', category: 'oriental', price: 99999, desc: '雙層珠鏈，清雅脫俗', image: '' },
+            { id: 5, name: '翡翠套鏈', series: '藏玉', category: 'oriental', price: 99999, desc: '雙層設計，東方韻味', image: '' },
+            { id: 6, name: '翡翠手鐲', series: '藏玉', category: 'oriental', price: 99999, desc: '冰綠圓潤，歲月靜好', image: '' },
+            
+            // 日常之光
+            { id: 7, name: '經典珍珠項鏈', series: '滄海明珠', category: 'daily', price: 99999, desc: '淡水珍珠，簡約百搭', image: '' },
+            { id: 8, name: '珍珠項鏈', series: '滄海明珠', category: 'daily', price: 99999, desc: '大溪地黑珍珠，神秘優雅', image: '' },
+            { id: 9, name: '珍珠耳鏈', series: '滄海明珠', category: 'daily', price: 99999, desc: '流蘇設計，優雅搖曳', image: '' },
+            { id: 10, name: '青金石項鏈', series: '江南', category: 'daily', price: 99999, desc: '青金石藍，深邃優雅', image: '' },
+            { id: 11, name: '18K金鑲鑽婚戒', series: '微光', category: 'daily', price: 99999, desc: '經典六爪，永恆之愛', image: '' },
+            { id: 12, name: '翡翠手鏈', series: '藏玉', category: 'daily', price: 99999, desc: '冰種翡翠，溫潤通透', image: '' }
+        ];
+
+        // Save products to localStorage
+        function saveProducts() {
+            localStorage.setItem('shiguang_products', JSON.stringify(products));
+        }
+
+        // Shopping Cart
+        let cart = [];
+        let cartCount = 0;
+        let currentEditProduct = null;
+        let currentUploadProduct = null;
+        let tempImageData = null;
+
+        // Load Products
+        function loadProducts() {
+            loadCategoryProducts('oriental', 'orientalProducts');
+            loadCategoryProducts('daily', 'dailyProducts');
+        }
+
+        function loadCategoryProducts(category, containerId) {
+            const container = document.getElementById(containerId);
+            const categoryProducts = products.filter(p => p.category === category);
+            
+            container.innerHTML = categoryProducts.map(product => `
+                <div class="product-card fade-in" data-series="${product.series}">
+                    <div class="product-image" onmousemove="magnify(event, '${product.image}')" onmouseleave="removeMagnifier(event)">
+                        ${product.image ? `<img src="${product.image}" alt="${product.name}">` : `<div class="placeholder">💎</div>`}
+                        <div class="image-actions">
+                            <button class="image-action-btn" onclick="openImageUpload(${product.id})">上傳</button>
+                            ${product.image ? `<button class="image-action-btn" onclick="deleteImage(${product.id})">刪除</button>` : ''}
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <div class="product-name">${product.name}</div>
+                        <div class="product-desc">${product.series}系列 · ${product.desc}</div>
+                        <div class="product-price-section">
+                            <div class="product-price" id="price-${product.id}">NT$ ${product.price.toLocaleString()}</div>
+                            <button class="edit-price-btn" onclick="openPriceEdit(${product.id})">編輯價格</button>
+                        </div>
+                        <button class="add-to-cart" onclick="addToCart(${product.id})">加入購物車</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Magnifier Effect
+        function magnify(e, imageSrc) {
+            if (!imageSrc) return;
+            
+            const imageContainer = e.currentTarget;
+            let lens = imageContainer.querySelector('.magnifier-lens');
+            
+            if (!lens) {
+                lens = document.createElement('div');
+                lens.className = 'magnifier-lens';
+                imageContainer.appendChild(lens);
+            }
+            
+            const img = imageContainer.querySelector('img');
+            if (!img) return;
+            
+            const rect = imageContainer.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            
+            const lensSize = 150;
+            lens.style.left = (x - lensSize / 2) + 'px';
+            lens.style.top = (y - lensSize / 2) + 'px';
+            
+            const zoom = 2.5;
+            const bgX = -((x / rect.width) * img.naturalWidth * zoom - lensSize / 2);
+            const bgY = -((y / rect.height) * img.naturalHeight * zoom - lensSize / 2);
+            
+            lens.style.backgroundImage = `url('${imageSrc}')`;
+            lens.style.backgroundSize = `${img.naturalWidth * zoom}px ${img.naturalHeight * zoom}px`;
+            lens.style.backgroundPosition = `${bgX}px ${bgY}px`;
+            lens.style.opacity = '1';
+        }
+
+        function removeMagnifier(e) {
+            const lens = e.currentTarget.querySelector('.magnifier-lens');
+            if (lens) {
+                lens.style.opacity = '0';
+            }
+        }
+
+        // Image Upload Functions
+        function openImageUpload(productId) {
+            currentUploadProduct = products.find(p => p.id === productId);
+            document.getElementById('imageUploadModal').classList.add('active');
+            document.getElementById('previewArea').classList.remove('active');
+            tempImageData = null;
+        }
+
+        function closeImageUpload() {
+            document.getElementById('imageUploadModal').classList.remove('active');
+            document.getElementById('imageFileInput').value = '';
+            currentUploadProduct = null;
+            tempImageData = null;
+        }
+
+        function handleImageSelect(event) {
+            const file = event.target.files[0];
+            if (file && file.type.startsWith('image/')) {
+                const reader = new FileReader();
+                reader.onload = function(e) {
+                    tempImageData = e.target.result;
+                    document.getElementById('previewImage').src = tempImageData;
+                    document.getElementById('previewArea').classList.add('active');
+                };
+                reader.readAsDataURL(file);
+            }
+        }
+
+        function confirmImageUpload() {
+            if (currentUploadProduct && tempImageData) {
+                currentUploadProduct.image = tempImageData;
+                saveProducts();
+                loadProducts();
+                closeImageUpload();
+                alert('圖片上傳成功！');
+            }
+        }
+
+        function deleteImage(productId) {
+            if (confirm('確定要刪除此圖片嗎？')) {
+                const product = products.find(p => p.id === productId);
+                if (product) {
+                    product.image = '';
+                    saveProducts();
+                    loadProducts();
+                    alert('圖片已刪除！');
+                }
+            }
+        }
+
+        // Drag and Drop
+        const uploadArea = document.getElementById('uploadArea');
+        
+        ['dragenter', 'dragover', 'dragleave', 'drop'].forEach(eventName => {
+            uploadArea.addEventListener(eventName, preventDefaults, false);
+        });
+
+        function preventDefaults(e) {
+            e.preventDefault();
+            e.stopPropagation();
+        }
+
+        ['dragenter', 'dragover'].forEach(eventName => {
+            uploadArea.addEventListener(eventName, () => {
+                uploadArea.classList.add('dragover');
+            }, false);
+        });
+
+        ['dragleave', 'drop'].forEach(eventName => {
+            uploadArea.addEventListener(eventName, () => {
+                uploadArea.classList.remove('dragover');
+            }, false);
+        });
+
+        uploadArea.addEventListener('drop', handleDrop, false);
+
+        function handleDrop(e) {
+            const dt = e.dataTransfer;
+            const files = dt.files;
+            if (files.length > 0) {
+                const file = files[0];
+                if (file.type.startsWith('image/')) {
+                    const reader = new FileReader();
+                    reader.onload = function(e) {
+                        tempImageData = e.target.result;
+                        document.getElementById('previewImage').src = tempImageData;
+                        document.getElementById('previewArea').classList.add('active');
+                    };
+                    reader.readAsDataURL(file);
+                }
+            }
+        }
+
+        // Price Edit Functions
+        function openPriceEdit(productId) {
+            currentEditProduct = products.find(p => p.id === productId);
+            if (currentEditProduct) {
+                document.getElementById('editProductName').value = currentEditProduct.name;
+                document.getElementById('editProductPrice').value = currentEditProduct.price;
+                document.getElementById('priceEditModal').classList.add('active');
+            }
+        }
+
+        function closePriceEdit() {
+            document.getElementById('priceEditModal').classList.remove('active');
+            currentEditProduct = null;
+        }
+
+        function savePrice() {
+            if (currentEditProduct) {
+                const newPrice = parseInt(document.getElementById('editProductPrice').value);
+                if (newPrice > 0) {
+                    currentEditProduct.price = newPrice;
+                    saveProducts();
+                    document.getElementById(`price-${currentEditProduct.id}`).textContent = `NT$ ${newPrice.toLocaleString()}`;
+                    alert('價格已更新！');
+                    closePriceEdit();
+                } else {
+                    alert('請輸入有效的價格！');
+                }
+            }
+        }
+
+        // Cart Functions
+        function toggleCart() {
+            const modal = document.getElementById('cartModal');
+            modal.classList.toggle('active');
+        }
+
+        function addToCart(productId) {
+            const product = products.find(p => p.id === productId);
+            if (product) {
+                cart.push({...product});
+                cartCount++;
+                updateCart();
+                alert(`已將「${product.name}」加入購物車`);
+            }
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            cartCount--;
+            updateCart();
+        }
+
+        function updateCart() {
+            document.querySelector('.cart-count').textContent = cartCount;
+            
+            const cartItems = document.getElementById('cartItems');
+            const cartTotal = document.getElementById('cartTotal');
+            
+            if (cart.length === 0) {
+                cartItems.innerHTML = '<p style="text-align: center; color: var(--text-light); padding: 3rem;">購物車是空的</p>';
+                cartTotal.textContent = 'NT$ 0';
+                return;
+            }
+            
+            let total = 0;
+            let html = '';
+            
+            cart.forEach((item, index) => {
+                total += item.price;
+                html += `
+                    <div class="cart-item">
+                        <div class="cart-item-image">
+                            ${item.image ? `<img src="${item.image}" alt="${item.name}">` : '<div style="color: var(--text-light);">💎</div>'}
+                        </div>
+                        <div class="cart-item-info">
+                            <div class="cart-item-name">${item.name}</div>
+                            <div class="cart-item-price">NT$ ${item.price.toLocaleString()}</div>
+                            <button class="remove-item" onclick="removeFromCart(${index})">移除</button>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            cartItems.innerHTML = html;
+            cartTotal.textContent = `NT$ ${total.toLocaleString()}`;
+        }
+
+        // Payment Functions
+        function openPayment() {
+            if (cart.length === 0) {
+                alert('購物車是空的！');
+                return;
+            }
+            
+            const total = cart.reduce((sum, item) => sum + item.price, 0);
+            document.getElementById('paymentAmount').textContent = `應付金額: NT$ ${total.toLocaleString()}`;
+            document.getElementById('paymentModal').classList.add('active');
+        }
+
+        function closePayment() {
+            document.getElementById('paymentModal').classList.remove('active');
+        }
+
+        function formatCardNumber(input) {
+            let value = input.value.replace(/\s/g, '');
+            value = value.replace(/[^0-9]/g, '');
+            let formatted = value.match(/.{1,4}/g);
+            input.value = formatted ? formatted.join(' ') : value;
+        }
+
+        function formatExpiry(input) {
+            let value = input.value.replace(/\D/g, '');
+            if (value.length >= 2) {
+                value = value.slice(0, 2) + '/' + value.slice(2, 4);
+            }
+            input.value = value;
+        }
+
+        function processPayment(e) {
+            e.preventDefault();
+            alert('正在處理付款...');
+            setTimeout(() => {
+                alert('付款成功！感謝您的購買，我們將盡快為您安排配送。');
+                cart = [];
+                cartCount = 0;
+                updateCart();
+                closePayment();
+                toggleCart();
+            }, 1500);
+        }
+
+        // Appointment Form
+        function handleAppointment(e) {
+            e.preventDefault();
+            alert('預約成功！我們將盡快與您聯繫確認預約時間。');
+            e.target.reset();
+        }
+
+        // Scroll Animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Close modals when clicking outside
+        document.addEventListener('click', (e) => {
+            const paymentModal = document.getElementById('paymentModal');
+            const priceEditModal = document.getElementById('priceEditModal');
+            const imageUploadModal = document.getElementById('imageUploadModal');
+            
+            if (e.target === paymentModal) closePayment();
+            if (e.target === priceEditModal) closePriceEdit();
+            if (e.target === imageUploadModal) closeImageUpload();
+        });
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            loadProducts();
+        });
+    </script>
+</body>
+</html>
