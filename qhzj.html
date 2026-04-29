@@ -1,0 +1,1118 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>騏驊珍琚電梯民宿｜頭城2天1夜 賞鯨×飛行傘×衝浪</title>
+<meta name="description" content="入住騏驊珍琚電梯民宿，2天1夜頭城精彩之旅。賞鯨、飛行傘、衝浪一次滿足。木質設計、電梯民宿、包棟首選。0939-021788。" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Ma+Shan+Zheng&family=ZCOOL+KuaiLe&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #0c2335;
+  --primary-2: #1a4d6e;
+  --gold: #c89b3c;
+  --gold-deep: #a47a26;
+  --gold-light: #e8c987;
+  --cream: #faf3e6;
+  --paper: #fdf9f0;
+  --ink: #1a1a1a;
+  --muted: #6b7c8c;
+  --surf: #16a085;
+  --family: #b85a7e;
+  --upgrade: #d97a2b;
+  --serif: "Noto Serif TC", "Playfair Display", serif;
+  --sans:  "Noto Sans TC", "PingFang TC", -apple-system, sans-serif;
+  --container: 1200px;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; border: none; }
+.container { max-width: var(--container); margin: 0 auto; padding: 0 28px; }
+
+.ornament { display: inline-flex; align-items: center; gap: 14px; color: var(--gold); font-size: 13px; letter-spacing: 6px; font-weight: 700; }
+.ornament::before, .ornament::after {
+  content: ""; display: block; width: 38px; height: 1px; background: var(--gold); opacity: .6;
+}
+
+/* Top Bar */
+.topbar {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(253,249,240,.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(200,155,60,.18);
+}
+.topbar .inner {
+  max-width: var(--container); margin: 0 auto;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 28px;
+}
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand-logo {
+  width: 42px; height: 42px;
+  background: linear-gradient(135deg, var(--primary), var(--gold));
+  display: grid; place-items: center;
+  color: white; font-weight: 900; font-family: var(--serif);
+  font-size: 20px;
+  border: 2px solid var(--gold-light);
+}
+.brand-name { font-family: "Ma Shan Zheng", "ZCOOL KuaiLe", "標楷體", "DFKai-SB", "Kaiti TC", "STKaiti", cursive; font-size: 26px; font-weight: 900; color: var(--primary); letter-spacing: 3px; line-height: 1; }
+.brand-sub { font-size: 10px; color: var(--gold-deep); letter-spacing: 3px; font-weight: 700; }
+.nav { display: flex; gap: 32px; font-size: 14px; font-weight: 500; }
+.nav a { color: var(--primary); transition: color .2s; position: relative; }
+.nav a::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -6px;
+  height: 1px; background: var(--gold); transform: scaleX(0);
+  transition: transform .25s;
+}
+.nav a:hover { color: var(--gold-deep); }
+.nav a:hover::after { transform: scaleX(1); }
+.topbar-cta {
+  background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+  color: white;
+  padding: 11px 22px;
+  font-weight: 700; font-size: 14px; letter-spacing: 1px;
+  transition: transform .2s, box-shadow .2s;
+}
+.topbar-cta:hover { transform: translateY(-1px); box-shadow: 0 8px 24px rgba(200,155,60,.4); }
+
+/* Hero */
+.hero {
+  position: relative;
+  min-height: 100vh; min-height: 100dvh;
+  display: flex; align-items: stretch;
+  overflow: hidden;
+  color: white;
+  background: var(--primary);
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background-image: url('images/guishan-island.jpg');
+  background-size: cover;
+  background-position: center;
+  filter: brightness(.7) saturate(1.1);
+}
+.hero-bg::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(180deg, rgba(12,35,53,.35) 0%, rgba(12,35,53,.6) 60%, rgba(12,35,53,.92) 100%),
+    radial-gradient(ellipse at 70% 40%, transparent 0%, rgba(12,35,53,.4) 70%);
+}
+.hero-inner {
+  position: relative; z-index: 2;
+  width: 100%; max-width: var(--container); margin: 0 auto;
+  padding: 120px 28px 80px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 60px; align-items: center;
+}
+.hero-vleft {
+  position: absolute;
+  left: 28px; top: 50%; transform: translateY(-50%) rotate(-90deg);
+  transform-origin: left center;
+  font-size: 11px; letter-spacing: 8px; font-weight: 700;
+  color: var(--gold-light); white-space: nowrap; z-index: 3;
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 14px;
+  font-size: 12px; letter-spacing: 6px; font-weight: 700;
+  color: var(--gold-light);
+  margin-bottom: 22px;
+}
+.hero-eyebrow::before { content: ""; width: 32px; height: 1px; background: var(--gold-light); }
+.hero h1 {
+  font-family: var(--serif);
+  font-size: clamp(40px, 6vw, 84px);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+  text-shadow: 0 6px 30px rgba(0,0,0,.5);
+}
+.hero h1 .gold { color: var(--gold); }
+.hero h1 .accent {
+  font-style: italic;
+  font-family: "Playfair Display", var(--serif);
+  font-weight: 700;
+  font-size: .82em;
+  display: inline-block;
+}
+.hero .sub {
+  font-family: var(--serif);
+  font-size: clamp(20px, 2.4vw, 28px);
+  margin-bottom: 8px;
+  font-weight: 500;
+  letter-spacing: 4px;
+}
+.hero .tag { font-size: 16px; opacity: .85; margin-bottom: 36px; letter-spacing: 1px; }
+.trust-line {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: linear-gradient(135deg, rgba(200,155,60,.95), rgba(164,122,38,.95));
+  padding: 16px 28px;
+  font-family: var(--serif);
+  font-size: 19px; font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 36px;
+  box-shadow: 0 12px 32px rgba(200,155,60,.35);
+  border: 1px solid var(--gold-light);
+}
+.trust-line .dot { width: 6px; height: 6px; border-radius: 50%; background: white; }
+.cta-row { display: flex; gap: 14px; flex-wrap: wrap; }
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  padding: 17px 36px;
+  font-weight: 700; font-size: 15px; letter-spacing: 2px;
+  transition: transform .2s, box-shadow .2s;
+  text-align: center; white-space: nowrap;
+  position: relative; overflow: hidden;
+}
+.btn-primary {
+  background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+  color: white;
+  box-shadow: 0 10px 28px rgba(200,155,60,.4);
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 14px 36px rgba(200,155,60,.55); }
+.btn-secondary {
+  background: rgba(255,255,255,.08);
+  color: white;
+  border: 1.5px solid rgba(255,255,255,.5);
+  backdrop-filter: blur(8px);
+}
+.btn-secondary:hover { background: white; color: var(--primary); }
+.btn-line { background: #06c755; color: white; box-shadow: 0 10px 28px rgba(6,199,85,.4); }
+.btn-line:hover { transform: translateY(-2px); }
+.btn-ghost { background: transparent; color: var(--primary); border: 1.5px solid var(--primary); }
+.btn-ghost:hover { background: var(--primary); color: white; }
+
+.hero-collage {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 140px 140px 140px;
+  gap: 12px; height: 460px;
+}
+.hero-collage > div {
+  background-size: cover; background-position: center;
+  border: 2px solid rgba(200,155,60,.3);
+  box-shadow: 0 14px 40px rgba(0,0,0,.5);
+  transition: transform .4s;
+}
+.hero-collage > div:hover { transform: scale(1.04); z-index: 5; }
+.hero-collage .c1 { grid-column: 1; grid-row: 1 / 3; background-image: url('images/exp-whale.png'); }
+.hero-collage .c2 { grid-column: 2; grid-row: 1; background-image: url('images/exp-paraglide.png'); }
+.hero-collage .c3 { grid-column: 2; grid-row: 2; background-image: url('images/exp-surf.png'); }
+.hero-collage .c4 { grid-column: 1 / 3; grid-row: 3; background-image: url('images/living.jpg'); }
+
+.hero-features {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin-top: 60px;
+  border-top: 1px solid rgba(200,155,60,.3);
+  border-bottom: 1px solid rgba(200,155,60,.3);
+}
+.hero-feature {
+  padding: 22px 18px;
+  text-align: center;
+  border-right: 1px solid rgba(200,155,60,.2);
+}
+.hero-feature:last-child { border-right: none; }
+.hero-feature .ic { font-size: 22px; margin-bottom: 8px; display: block; color: var(--gold-light); }
+.hero-feature .t { font-weight: 700; font-size: 14px; letter-spacing: 2px; margin-bottom: 2px; }
+.hero-feature .d { opacity: .75; font-size: 12px; }
+
+/* Sections */
+.section { padding: 120px 0; position: relative; }
+.section-title { text-align: center; margin-bottom: 72px; }
+.section-title .ornament { margin-bottom: 14px; }
+.section-title h2 {
+  font-family: var(--serif);
+  font-size: clamp(32px, 4.5vw, 52px);
+  font-weight: 900;
+  color: var(--primary);
+  margin-bottom: 14px;
+  line-height: 1.2;
+  letter-spacing: 1px;
+}
+.section-title h2 .it {
+  font-style: italic;
+  font-family: "Playfair Display", var(--serif);
+  color: var(--gold-deep);
+  font-weight: 400;
+}
+.section-title p {
+  color: var(--muted);
+  font-size: 16px; letter-spacing: 1px;
+  max-width: 620px; margin: 0 auto;
+}
+
+/* B&B */
+.bnb { background: linear-gradient(180deg, var(--paper) 0%, white 100%); }
+.bnb-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 80px; align-items: center;
+}
+.bnb-text h2 {
+  font-family: var(--serif);
+  font-size: clamp(32px, 4vw, 52px);
+  color: var(--primary); font-weight: 900;
+  margin: 8px 0 24px; line-height: 1.18; letter-spacing: 1px;
+}
+.bnb-text h2 .it {
+  font-family: "Playfair Display", var(--serif);
+  font-style: italic;
+  color: var(--gold-deep);
+  font-weight: 700;
+  display: block;
+  font-size: .55em;
+  letter-spacing: 6px;
+  margin-bottom: 8px;
+}
+.bnb-lead {
+  font-family: var(--serif);
+  font-size: 19px;
+  color: var(--primary-2);
+  margin-bottom: 36px;
+  line-height: 1.85;
+  font-weight: 500;
+  border-left: 2px solid var(--gold);
+  padding-left: 22px;
+}
+.bnb-points { list-style: none; margin-bottom: 36px; }
+.bnb-points li {
+  display: flex; align-items: flex-start; gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(0,0,0,.06);
+}
+.bnb-points li:last-child { border-bottom: none; }
+.bnb-points .num {
+  flex-shrink: 0;
+  font-family: var(--serif);
+  font-size: 22px; font-weight: 900;
+  color: var(--gold);
+  font-style: italic;
+  min-width: 36px;
+}
+.bnb-points strong {
+  color: var(--primary); display: block;
+  font-size: 17px; font-weight: 700;
+  margin-bottom: 4px; letter-spacing: 1px;
+}
+.bnb-points span { color: var(--muted); font-size: 14px; }
+.bnb-tagline {
+  background: linear-gradient(135deg, var(--cream), #f4e4c8);
+  border-left: 4px solid var(--gold);
+  padding: 28px 32px 24px;
+  font-family: var(--serif);
+  font-size: 20px; font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 32px;
+  letter-spacing: 2px; line-height: 1.6;
+  position: relative;
+}
+.bnb-tagline::before {
+  content: "❝"; position: absolute; top: 4px; left: 16px;
+  font-size: 56px; color: var(--gold-light);
+  font-family: var(--serif); line-height: 1;
+}
+.bnb-tagline-text { padding-left: 38px; }
+.bnb-images {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  grid-template-rows: 240px 240px 240px;
+  gap: 14px;
+}
+.bnb-images > div {
+  background-size: cover; background-position: center;
+  position: relative; overflow: hidden;
+  border: 1px solid rgba(200,155,60,.2);
+  transition: transform .4s;
+}
+.bnb-images > div:hover { transform: scale(1.02); }
+.bnb-images .b-living { grid-column: 1; grid-row: 1 / 3; background-image: url('images/living.jpg'); }
+.bnb-images .b-room1  { grid-column: 2; grid-row: 1; background-image: url('images/room-modern.jpg'); }
+.bnb-images .b-room2  { grid-column: 2; grid-row: 2; background-image: url('images/room-deluxe.jpg'); }
+.bnb-images .b-room3  { grid-column: 1 / 3; grid-row: 3; background-image: url('images/room-family.jpg'); }
+
+/* Rooms */
+.rooms { background: var(--cream); position: relative; }
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+.room-card {
+  background: white; overflow: hidden;
+  box-shadow: 0 14px 40px rgba(12,35,53,.08);
+  transition: transform .3s, box-shadow .3s;
+  position: relative;
+}
+.room-card::before {
+  content: ""; position: absolute; top: 12px; left: 12px;
+  width: 28px; height: 28px;
+  border-top: 1px solid var(--gold);
+  border-left: 1px solid var(--gold);
+  z-index: 5; pointer-events: none;
+}
+.room-card::after {
+  content: ""; position: absolute; bottom: 12px; right: 12px;
+  width: 28px; height: 28px;
+  border-bottom: 1px solid var(--gold);
+  border-right: 1px solid var(--gold);
+  z-index: 5; pointer-events: none;
+}
+.room-card:hover { transform: translateY(-6px); box-shadow: 0 24px 60px rgba(12,35,53,.16); }
+.room-cover {
+  height: 240px; background-size: cover; background-position: center;
+  transition: transform .5s;
+  position: relative;
+}
+.room-card:hover .room-cover { transform: scale(1.06); }
+.room-num {
+  position: absolute; top: 14px; right: 14px;
+  background: white;
+  padding: 6px 12px;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 18px; font-weight: 900;
+  color: var(--gold-deep); z-index: 6;
+}
+.room-body { padding: 24px 22px 28px; text-align: center; }
+.room-en {
+  font-family: var(--serif); font-style: italic;
+  font-size: 12px; letter-spacing: 4px;
+  color: var(--gold-deep);
+  margin-bottom: 6px; text-transform: uppercase;
+}
+.room-body h4 {
+  font-family: var(--serif);
+  color: var(--primary); font-size: 21px; font-weight: 900;
+  margin-bottom: 6px; letter-spacing: 1px;
+}
+.room-body p { font-size: 13px; color: var(--muted); letter-spacing: 1px; }
+
+/* Plans */
+.plans-section { background: white; position: relative; }
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+}
+.plan-card {
+  background: white;
+  overflow: hidden;
+  box-shadow: 0 16px 48px rgba(12,35,53,.10);
+  display: flex; flex-direction: column;
+  transition: transform .3s, box-shadow .3s;
+  position: relative;
+  border-top: 4px solid var(--gold);
+}
+.plan-card.upgrade { border-top-color: var(--upgrade); }
+.plan-card.surf { border-top-color: var(--surf); }
+.plan-card.family { border-top-color: var(--family); }
+.plan-card:hover { transform: translateY(-8px); box-shadow: 0 28px 72px rgba(12,35,53,.18); }
+.plan-cover { height: 220px; background-size: cover; background-position: center; position: relative; }
+.plan-cover::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 50%, rgba(0,0,0,.5));
+}
+.plan-cover .badge {
+  position: absolute; top: 16px; right: 16px;
+  background: rgba(255,255,255,.96);
+  color: var(--primary);
+  padding: 7px 14px;
+  font-size: 11px; font-weight: 800; letter-spacing: 2px;
+  z-index: 2;
+}
+.plan-cover .badge.hot {
+  background: linear-gradient(135deg, var(--gold), var(--gold-deep));
+  color: white;
+}
+.plan-cover .ribbon {
+  position: absolute; top: 0; left: 0;
+  background: linear-gradient(135deg, var(--primary), var(--primary-2));
+  color: var(--gold-light);
+  padding: 10px 22px;
+  font-family: var(--serif); font-style: italic;
+  font-size: 14px; font-weight: 700;
+  letter-spacing: 2px; z-index: 2;
+}
+.plan-body { padding: 30px 26px 24px; flex: 1; display: flex; flex-direction: column; }
+.plan-en {
+  font-family: var(--serif); font-style: italic;
+  font-size: 11px; letter-spacing: 5px;
+  color: var(--gold-deep);
+  margin-bottom: 8px; text-transform: uppercase;
+}
+.plan-card.upgrade .plan-en { color: var(--upgrade); }
+.plan-card.surf .plan-en { color: var(--surf); }
+.plan-card.family .plan-en { color: var(--family); }
+.plan-name {
+  font-family: var(--serif);
+  font-size: 26px; font-weight: 900;
+  color: var(--primary);
+  margin-bottom: 12px; letter-spacing: 1px; line-height: 1.3;
+}
+.plan-desc { font-size: 14px; color: var(--muted); margin-bottom: 22px; min-height: 42px; line-height: 1.7; }
+.plan-itin {
+  border-top: 1px dashed rgba(0,0,0,.12);
+  padding-top: 18px;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+.plan-itin .day {
+  font-family: var(--serif); font-style: italic;
+  font-weight: 700;
+  color: var(--gold-deep);
+  margin: 10px 0 6px;
+  font-size: 12px; letter-spacing: 4px;
+}
+.plan-itin .day:first-child { margin-top: 0; }
+.plan-card.upgrade .plan-itin .day { color: var(--upgrade); }
+.plan-card.surf .plan-itin .day { color: var(--surf); }
+.plan-card.family .plan-itin .day { color: var(--family); }
+.plan-itin ul { list-style: none; padding-left: 0; }
+.plan-itin li { padding: 3px 0; color: var(--ink); position: relative; padding-left: 18px; line-height: 1.6; }
+.plan-itin li::before {
+  content: "▪"; position: absolute; left: 4px; top: 1px;
+  color: var(--gold);
+}
+.plan-card.surf .plan-itin li::before { color: var(--surf); }
+.plan-card.family .plan-itin li::before { color: var(--family); }
+.plan-card.upgrade .plan-itin li::before { color: var(--upgrade); }
+.plan-price {
+  margin-top: auto; padding-top: 18px;
+  border-top: 1px solid rgba(0,0,0,.08);
+  display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap;
+}
+.plan-price .ntd { font-size: 12px; color: var(--muted); letter-spacing: 1px; }
+.plan-price .num {
+  font-family: var(--serif);
+  font-size: 38px; font-weight: 900;
+  color: var(--primary); letter-spacing: -1px;
+  line-height: 1;
+}
+.plan-price .unit { font-size: 13px; color: var(--muted); }
+.plan-cta {
+  display: block;
+  margin: 16px 26px 26px;
+  padding: 15px;
+  text-align: center;
+  background: var(--primary);
+  color: white;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 4px;
+  transition: background .2s;
+}
+.plan-card.upgrade .plan-cta { background: var(--upgrade); }
+.plan-card.surf .plan-cta { background: var(--surf); }
+.plan-card.family .plan-cta { background: var(--family); }
+.plan-cta:hover { filter: brightness(1.15); }
+
+.plan-card.classic .plan-cover { background-image: url('images/exp-whale.png'); }
+.plan-card.upgrade .plan-cover { background-image: url('images/exp-paraglide.png'); }
+.plan-card.surf .plan-cover { background-image: url('images/exp-surf.png'); }
+.plan-card.family .plan-cover { background-image: url('images/exp-bike.png'); }
+
+/* Experiences */
+.exp-section { background: var(--paper); }
+.exp-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+.exp-card {
+  background: white; overflow: hidden;
+  border: 1px solid rgba(200,155,60,.2);
+  transition: transform .3s, box-shadow .3s;
+  text-align: center; position: relative;
+}
+.exp-card:hover { transform: translateY(-6px); box-shadow: 0 18px 48px rgba(12,35,53,.14); }
+.exp-img { height: 170px; background-size: cover; background-position: center; transition: transform .5s; }
+.exp-card:hover .exp-img { transform: scale(1.06); }
+.exp-img.img-whale     { background-image: url('images/exp-whale.png'); }
+.exp-img.img-speedboat { background-image: url('images/exp-speedboat.png'); }
+.exp-img.img-paraglide { background-image: url('images/exp-paraglide.png'); }
+.exp-img.img-surf      { background-image: url('images/exp-surf.png'); }
+.exp-img.img-bike      { background-image: url('images/exp-bike.png'); }
+.exp-body { padding: 22px 16px; }
+.exp-en {
+  font-family: var(--serif); font-style: italic;
+  font-size: 10px; letter-spacing: 3px;
+  color: var(--gold-deep);
+  margin-bottom: 4px; text-transform: uppercase;
+}
+.exp-body h4 {
+  font-family: var(--serif);
+  font-size: 19px; font-weight: 900;
+  color: var(--primary);
+  margin-bottom: 6px; letter-spacing: 1px;
+}
+.exp-body p { font-size: 13px; color: var(--muted); margin-bottom: 14px; min-height: 38px; }
+.exp-body .price {
+  display: inline-block;
+  background: var(--cream);
+  border: 1px solid var(--gold-light);
+  padding: 8px 16px;
+  font-family: var(--serif);
+  font-weight: 800; color: var(--primary);
+  font-size: 16px; letter-spacing: 1px;
+}
+.exp-body .price small { font-size: 11px; color: var(--muted); font-weight: 500; margin-left: 2px; }
+
+/* Around */
+.around-section { background: var(--cream); position: relative; }
+.around-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr;
+  grid-template-rows: 280px 280px;
+  gap: 16px;
+}
+.around-card {
+  position: relative; overflow: hidden;
+  background-size: cover; background-position: center;
+  box-shadow: 0 14px 40px rgba(12,35,53,.12);
+  transition: transform .3s; cursor: pointer;
+}
+.around-card:hover { transform: translateY(-4px); }
+.around-card::before {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 30%, rgba(12,35,53,.92));
+  transition: opacity .3s;
+}
+.around-card .label {
+  position: absolute; left: 0; right: 0; bottom: 0;
+  padding: 28px 22px 22px;
+  color: white; z-index: 2;
+}
+.around-card .label .en {
+  font-family: var(--serif); font-style: italic;
+  font-size: 11px; letter-spacing: 4px;
+  color: var(--gold-light);
+  margin-bottom: 4px; text-transform: uppercase;
+}
+.around-card h4 {
+  font-family: var(--serif);
+  font-size: 22px; font-weight: 900;
+  margin-bottom: 4px; letter-spacing: 1px;
+}
+.around-card p { font-size: 13px; opacity: .85; letter-spacing: 1px; }
+.around-card.big { grid-row: 1 / 3; }
+.around-card.big h4 { font-size: 32px; }
+
+/* CTA */
+.cta-section {
+  background:
+    linear-gradient(135deg, rgba(12,35,53,.85), rgba(26,77,110,.78)),
+    url('images/coast-sunset-real.jpg');
+  background-size: cover; background-position: center;
+  background-attachment: fixed;
+  color: white; text-align: center;
+  position: relative;
+}
+.cta-section::before, .cta-section::after {
+  content: ""; position: absolute; left: 50%; transform: translateX(-50%);
+  width: 80px; height: 1px; background: var(--gold);
+}
+.cta-section::before { top: 70px; }
+.cta-section::after { bottom: 70px; }
+.cta-section .ornament { color: var(--gold-light); margin-bottom: 24px; }
+.cta-section .ornament::before, .cta-section .ornament::after { background: var(--gold-light); }
+.cta-section h2 {
+  font-family: var(--serif);
+  font-size: clamp(36px, 5.5vw, 64px);
+  font-weight: 900;
+  margin-bottom: 20px;
+  line-height: 1.2;
+  letter-spacing: 4px;
+  text-shadow: 0 4px 24px rgba(0,0,0,.5);
+}
+.cta-section h2 .hl { color: var(--gold); }
+.cta-section h2 .it {
+  font-family: "Playfair Display", var(--serif);
+  font-style: italic; display: block;
+  font-size: .58em; color: var(--gold-light);
+  letter-spacing: 8px; margin-bottom: 10px;
+}
+.cta-section p { font-size: 17px; opacity: .92; margin-bottom: 44px; letter-spacing: 2px; }
+.cta-section .cta-row { justify-content: center; }
+.cta-section .btn { padding: 19px 48px; font-size: 16px; }
+
+/* Footer */
+.footer { background: var(--primary); color: white; padding: 80px 0 32px; position: relative; }
+.footer::before {
+  content: ""; position: absolute; top: 0; left: 0; right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, var(--gold-deep), var(--gold), var(--gold-deep));
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 40px; margin-bottom: 48px;
+}
+.footer h4 {
+  font-family: var(--serif);
+  font-size: 14px; font-weight: 800;
+  margin-bottom: 18px; color: var(--gold-light);
+  letter-spacing: 4px;
+}
+.footer p, .footer a { font-size: 14px; opacity: .85; margin-bottom: 8px; display: block; line-height: 1.7; }
+.footer a:hover { opacity: 1; color: var(--gold-light); }
+.footer-brand {
+  font-family: "Ma Shan Zheng", "ZCOOL KuaiLe", "標楷體", "DFKai-SB", "Kaiti TC", "STKaiti", cursive;
+  font-size: 36px; font-weight: 900;
+  margin-bottom: 14px; color: white; letter-spacing: 4px;
+  line-height: 1.1;
+}
+.footer-brand-en {
+  font-family: var(--serif); font-style: italic;
+  font-size: 12px; letter-spacing: 6px;
+  color: var(--gold-light);
+  margin-bottom: 18px;
+}
+.footer-bottom {
+  border-top: 1px solid rgba(255,255,255,.12);
+  padding-top: 28px;
+  text-align: center;
+  font-size: 12px; opacity: .55; letter-spacing: 2px;
+}
+.contact-line { display: flex; align-items: flex-start; gap: 12px; font-size: 14px; margin-bottom: 14px; }
+.contact-line .ic {
+  width: 32px; height: 32px;
+  border: 1px solid rgba(200,155,60,.4);
+  display: grid; place-items: center;
+  flex-shrink: 0; color: var(--gold-light);
+}
+
+.mobile-cta-bar {
+  display: none;
+  position: fixed; bottom: 0; left: 0; right: 0;
+  background: white;
+  border-top: 2px solid var(--gold);
+  box-shadow: 0 -4px 24px rgba(0,0,0,.12);
+  padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+  z-index: 90; gap: 8px;
+}
+.mobile-cta-bar .btn { flex: 1; padding: 14px 0; font-size: 14px; letter-spacing: 1px; }
+
+@media (max-width: 1024px) {
+  .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+  .hero-collage { height: 320px; grid-template-rows: 100px 100px 100px; max-width: 600px; }
+  .hero-vleft { display: none; }
+}
+@media (max-width: 960px) {
+  .nav { display: none; }
+  .hero { min-height: auto; }
+  .hero-inner { padding: 80px 28px 60px; }
+  .hero-features { grid-template-columns: repeat(2, 1fr); margin-top: 36px; }
+  .hero-feature:nth-child(2) { border-right: none; }
+  .hero-feature:nth-child(1), .hero-feature:nth-child(2) { border-bottom: 1px solid rgba(200,155,60,.2); }
+  .section { padding: 80px 0; }
+  .section-title { margin-bottom: 48px; }
+  .bnb-grid { grid-template-columns: 1fr; gap: 40px; }
+  .bnb-images { grid-template-rows: 200px 200px 200px; }
+  .rooms-grid { grid-template-columns: repeat(2, 1fr); }
+  .plans-grid { grid-template-columns: repeat(2, 1fr); }
+  .exp-grid { grid-template-columns: repeat(2, 1fr); }
+  .around-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 240px 240px 240px; }
+  .around-card.big { grid-row: 1 / 3; grid-column: 1 / 3; }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .cta-section { background-attachment: scroll; }
+  body { padding-bottom: 76px; }
+  .mobile-cta-bar { display: flex; }
+}
+@media (max-width: 560px) {
+  .topbar-cta { display: none; }
+  .topbar .inner { padding: 12px 18px; }
+  .container { padding: 0 18px; }
+  .hero-inner { padding: 60px 18px 48px; }
+  .hero h1 { font-size: 36px; letter-spacing: 0; }
+  .hero .sub { font-size: 18px; letter-spacing: 2px; }
+  .trust-line { font-size: 16px; padding: 14px 20px; letter-spacing: 1px; }
+  .cta-row .btn { flex: 1; padding: 14px 16px; font-size: 13px; letter-spacing: 1px; }
+  .rooms-grid { grid-template-columns: 1fr; }
+  .plans-grid { grid-template-columns: 1fr; }
+  .exp-grid { grid-template-columns: 1fr 1fr; }
+  .around-grid { grid-template-columns: 1fr; grid-template-rows: 240px 200px 200px 200px 200px; }
+  .around-card.big { grid-row: 1 / 2; grid-column: 1 / 2; }
+  .around-card.big h4 { font-size: 24px; }
+  .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+  .bnb-images { grid-template-rows: 160px 160px 160px; }
+  .hero-collage { grid-template-rows: 80px 80px 80px; height: 260px; }
+}
+
+@keyframes float-up { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+.fade-up { animation: float-up .9s ease-out both; }
+.fade-up.d1 { animation-delay: .1s; }
+.fade-up.d2 { animation-delay: .25s; }
+.fade-up.d3 { animation-delay: .4s; }
+.fade-up.d4 { animation-delay: .55s; }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="inner">
+    <a href="#top" class="brand">
+      <div class="brand-logo">騏</div>
+      <div>
+        <div class="brand-name">騏驊珍琚</div>
+        <div class="brand-sub">TOUCHENG · YILAN</div>
+      </div>
+    </a>
+    <nav class="nav">
+      <a href="#bnb">民宿</a>
+      <a href="#rooms">房型</a>
+      <a href="#plans">行程方案</a>
+      <a href="#exp">體驗</a>
+      <a href="#around">周邊景點</a>
+      <a href="#contact">聯絡</a>
+    </nav>
+    <a href="#contact" class="topbar-cta">立即預約</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="hero-vleft">EST. TOUCHENG · YILAN · 2 DAYS 1 NIGHT</div>
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-eyebrow fade-up">BOUTIQUE B&amp;B · 頭城 · 宜蘭</div>
+      <h1 class="fade-up d1">
+        不用自己排行程<br />
+        <span class="gold">一次玩好</span><span class="accent"> 頭城</span>
+      </h1>
+      <p class="sub fade-up d2">賞鯨 · 飛行傘 · 衝浪</p>
+      <p class="tag fade-up d2">從海上到天空，整趟旅程我們幫你安排</p>
+      <div class="trust-line fade-up d3">
+        <span class="dot"></span>
+        你只要來，我們幫你全部安排好
+        <span class="dot"></span>
+      </div>
+      <div class="cta-row fade-up d4">
+        <a href="#contact" class="btn btn-primary">立 即 預 約</a>
+        <a href="#plans" class="btn btn-secondary">查看行程方案 →</a>
+      </div>
+    </div>
+    <div class="hero-collage fade-up d3">
+      <div class="c1"></div>
+      <div class="c2"></div>
+      <div class="c3"></div>
+      <div class="c4"></div>
+    </div>
+
+    <div class="hero-features" style="grid-column: 1 / -1;">
+      <div class="hero-feature fade-up d1"><span class="ic">⌂</span><div class="t">木質電梯民宿</div><div class="d">舒適 · 便利</div></div>
+      <div class="hero-feature fade-up d2"><span class="ic">❖</span><div class="t">包棟首選</div><div class="d">隱私 · 自在</div></div>
+      <div class="hero-feature fade-up d3"><span class="ic">✦</span><div class="t">多房型選擇</div><div class="d">情侶 / 親子 / 團體</div></div>
+      <div class="hero-feature fade-up d4"><span class="ic">◈</span><div class="t">近烏石港 · 外澳</div><div class="d">交通便利</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section bnb" id="bnb">
+  <div class="container">
+    <div class="bnb-grid">
+      <div class="bnb-text">
+        <div class="ornament">YOUR STAY</div>
+        <h2>
+          <span class="it">In a Place You Belong</span>
+          入住騏驊珍琚<br />電梯民宿
+        </h2>
+        <p class="bnb-lead">木質電梯民宿 · 包棟首選 · 團體最愛<br />從進門那一刻起，就感受到家的溫度。</p>
+        <ul class="bnb-points">
+          <li><span class="num">01</span><div><strong>木質設計｜溫馨舒適</strong><span>原木質感，房房透著溫度</span></div></li>
+          <li><span class="num">02</span><div><strong>電梯民宿｜長輩小孩都方便</strong><span>無障礙進出，全家都能輕鬆住</span></div></li>
+          <li><span class="num">03</span><div><strong>包棟首選｜朋友聚會最適合</strong><span>整棟你們的，怎麼玩都可以</span></div></li>
+          <li><span class="num">04</span><div><strong>多房型｜情侶／親子／團體</strong><span>2人到20人都能找到對的房</span></div></li>
+          <li><span class="num">05</span><div><strong>近烏石港・外澳｜交通方便</strong><span>下樓就能玩，景點開車5分鐘內</span></div></li>
+        </ul>
+        <div class="bnb-tagline"><div class="bnb-tagline-text">不是只是住宿，<br />而是整個旅程的起點。</div></div>
+        <div class="cta-row">
+          <a href="#rooms" class="btn btn-primary">查看房型</a>
+          <a href="#contact" class="btn btn-ghost">我要入住</a>
+        </div>
+      </div>
+      <div class="bnb-images">
+        <div class="b-living"></div>
+        <div class="b-room1"></div>
+        <div class="b-room2"></div>
+        <div class="b-room3"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section rooms" id="rooms">
+  <div class="container">
+    <div class="section-title">
+      <div class="ornament">ROOM TYPES</div>
+      <h2>多元房型 <span class="it">／</span> 總有一間適合你</h2>
+      <p>從情侶雅房到三人家庭房，皆採木質設計，呈現溫潤質感</p>
+    </div>
+    <div class="rooms-grid">
+      <div class="room-card">
+        <div class="room-cover" style="background-image:url('images/room-modern.jpg');"><span class="room-num">№ 01</span></div>
+        <div class="room-body"><div class="room-en">Onsen Quad</div><h4>溫泉四人房</h4><p>景觀浴池 · 四人寬敞</p></div>
+      </div>
+      <div class="room-card">
+        <div class="room-cover" style="background-image:url('images/room-wood-painted.jpg');"><span class="room-num">№ 02</span></div>
+        <div class="room-body"><div class="room-en">Premium Double</div><h4>高級雙人房</h4><p>原木雅致 · 雙人專屬</p></div>
+      </div>
+      <div class="room-card">
+        <div class="room-cover" style="background-image:url('images/room-deluxe.jpg');"><span class="room-num">№ 03</span></div>
+        <div class="room-body"><div class="room-en">Deluxe Quad</div><h4>豪華四人房</h4><p>陽台景觀 · 四人寬敞</p></div>
+      </div>
+      <div class="room-card">
+        <div class="room-cover" style="background-image:url('images/room-family.jpg');"><span class="room-num">№ 04</span></div>
+        <div class="room-body"><div class="room-en">Family Five</div><h4>五人家庭房</h4><p>五人寬敞 · 親子最愛</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section plans-section" id="plans">
+  <div class="container">
+    <div class="section-title">
+      <div class="ornament">PACKAGE PLANS</div>
+      <h2>四大精選行程 <span class="it">／</span> 挑一個就出發</h2>
+      <p>一次玩好頭城，從海上到天空</p>
+    </div>
+    <div class="plans-grid">
+      <article class="plan-card classic">
+        <div class="plan-cover">
+          <span class="ribbon">No.1 經典</span>
+          <span class="badge hot">最熱門</span>
+        </div>
+        <div class="plan-body">
+          <div class="plan-en">CLASSIC</div>
+          <div class="plan-name">賞鯨首選行程</div>
+          <p class="plan-desc">與海豚鯨魚相遇，來頭城一定要體驗</p>
+          <div class="plan-itin">
+            <div class="day">DAY 01</div>
+            <ul><li>烏石港賞鯨．登龜山島</li><li>自由活動．海邊漫步</li><li>入住騏驊珍琚</li></ul>
+            <div class="day">DAY 02</div>
+            <ul><li>北關海岸自行車道</li><li>頭城老街．在地小吃</li><li>滿載回憶</li></ul>
+          </div>
+          <div class="plan-price"><span class="ntd">NT$</span><span class="num">3,800</span><span class="unit">起 / 人</span></div>
+        </div>
+        <a href="#contact" class="plan-cta">我要選這個行程</a>
+      </article>
+
+      <article class="plan-card upgrade">
+        <div class="plan-cover">
+          <span class="ribbon">No.2 升級</span>
+          <span class="badge">高 CP</span>
+        </div>
+        <div class="plan-body">
+          <div class="plan-en">UPGRADE</div>
+          <div class="plan-name">海陸空全體驗</div>
+          <p class="plan-desc">賞鯨＋飛行傘，一次玩好玩滿</p>
+          <div class="plan-itin">
+            <div class="day">DAY 01</div>
+            <ul><li>烏石港賞鯨．登龜山島</li><li>快艇體驗．繞島之旅</li><li>入住騏驊珍琚</li></ul>
+            <div class="day">DAY 02</div>
+            <ul><li>飛行傘體驗．翱翔天空</li><li>頭城老街．在地小吃</li><li>期待下次再來</li></ul>
+          </div>
+          <div class="plan-price"><span class="ntd">NT$</span><span class="num">5,800</span><span class="unit">起 / 人</span></div>
+        </div>
+        <a href="#contact" class="plan-cta">我要選這個行程</a>
+      </article>
+
+      <article class="plan-card surf">
+        <div class="plan-cover">
+          <span class="ribbon">No.3 衝浪</span>
+          <span class="badge">IG最夯</span>
+        </div>
+        <div class="plan-body">
+          <div class="plan-en">SURF</div>
+          <div class="plan-name">熱血青春之旅</div>
+          <p class="plan-desc">衝浪＋飛行傘，年輕人最愛玩法</p>
+          <div class="plan-itin">
+            <div class="day">DAY 01</div>
+            <ul><li>外澳沙灘．衝浪體驗</li><li>自由活動．海邊放鬆</li><li>入住騏驊珍琚</li></ul>
+            <div class="day">DAY 02</div>
+            <ul><li>飛行傘體驗．翱翔天空</li><li>北關海岸自行車道</li><li>滿載回憶</li></ul>
+          </div>
+          <div class="plan-price"><span class="ntd">NT$</span><span class="num">5,800</span><span class="unit">起 / 人</span></div>
+        </div>
+        <a href="#contact" class="plan-cta">我要選這個行程</a>
+      </article>
+
+      <article class="plan-card family">
+        <div class="plan-cover">
+          <span class="ribbon">No.4 親子</span>
+          <span class="badge">全家適合</span>
+        </div>
+        <div class="plan-body">
+          <div class="plan-en">FAMILY</div>
+          <div class="plan-name">親子輕鬆行程</div>
+          <p class="plan-desc">適合全家一起玩，彈性安排輕鬆安全</p>
+          <div class="plan-itin">
+            <div class="day">DAY 01</div>
+            <ul><li>外澳沙灘．玩沙踏浪</li><li>蘭陽博物館．室內參觀</li><li>入住騏驊珍琚</li></ul>
+            <div class="day">DAY 02</div>
+            <ul><li>北關海岸自行車道</li><li>頭城老街．在地小吃</li><li>期待下次再見</li></ul>
+          </div>
+          <div class="plan-price"><span class="ntd">NT$</span><span class="num">5,800</span><span class="unit">起 / 人</span></div>
+        </div>
+        <a href="#contact" class="plan-cta">我要選這個行程</a>
+      </article>
+    </div>
+    <p style="text-align:center; margin-top:44px; color:var(--muted); font-size:13px; letter-spacing: 2px;">
+      * 以上價格為參考價，實際依季節及店家公告為準
+    </p>
+  </div>
+</section>
+
+<section class="section exp-section" id="exp">
+  <div class="container">
+    <div class="section-title">
+      <div class="ornament">ADD-ON EXPERIENCES</div>
+      <h2>讓旅程更精彩 <span class="it">／</span> 5項加購體驗</h2>
+      <p>自由組合你的玩法，海上、空中、海邊、陸地一次擁有</p>
+    </div>
+    <div class="exp-grid">
+      <div class="exp-card"><div class="exp-img img-whale"></div><div class="exp-body"><div class="exp-en">Whale Watching</div><h4>賞鯨體驗</h4><p>近距離感受海洋的生命力</p><div class="price">NT$ 1,200<small> 起</small></div></div></div>
+      <div class="exp-card"><div class="exp-img img-speedboat"></div><div class="exp-body"><div class="exp-en">Speedboat</div><h4>快艇體驗</h4><p>乘風破浪，刺激滿點</p><div class="price">NT$ 1,500<small> 起</small></div></div></div>
+      <div class="exp-card"><div class="exp-img img-paraglide"></div><div class="exp-body"><div class="exp-en">Paragliding</div><h4>飛行傘體驗</h4><p>翱翔天際，超震撼</p><div class="price">NT$ 1,200<small> 起</small></div></div></div>
+      <div class="exp-card"><div class="exp-img img-surf"></div><div class="exp-body"><div class="exp-en">Surfing</div><h4>衝浪體驗</h4><p>挑戰自我，熱血青春</p><div class="price">NT$ 1,500<small> 起</small></div></div></div>
+      <div class="exp-card"><div class="exp-img img-bike"></div><div class="exp-body"><div class="exp-en">Bike Rental</div><h4>腳踏車租借</h4><p>輕鬆漫遊海岸線</p><div class="price">NT$ 300<small> 起</small></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section around-section" id="around">
+  <div class="container">
+    <div class="section-title">
+      <div class="ornament">AROUND TOUCHENG</div>
+      <h2>周邊景點 <span class="it">／</span> 走出民宿就能玩</h2>
+      <p>從烏石港到龜山島，頭城精華景點全收錄</p>
+    </div>
+    <div class="around-grid">
+      <div class="around-card big" style="background-image:url('images/guishan-island.jpg');">
+        <div class="label"><div class="en">Guishan Island</div><h4>龜山島</h4><p>宜蘭的地標 · 賞鯨船的必遊景點</p></div>
+      </div>
+      <div class="around-card" style="background-image:url('images/lanyang-museum.jpg');">
+        <div class="label"><div class="en">Lanyang Museum</div><h4>蘭陽博物館</h4><p>必拍藍玻璃幾何建築</p></div>
+      </div>
+      <div class="around-card" style="background-image:url('images/wushih-port.jpg');">
+        <div class="label"><div class="en">Wushih Port</div><h4>烏石漁港</h4><p>賞鯨船起航地</p></div>
+      </div>
+      <div class="around-card" style="background-image:url('images/toucheng-oldstreet.jpg');">
+        <div class="label"><div class="en">Old Street</div><h4>頭城老街</h4><p>紙傘廊道 · 在地小吃</p></div>
+      </div>
+      <div class="around-card" style="background-image:url('images/north-coast.jpg');">
+        <div class="label"><div class="en">North Coast</div><h4>北關海岸</h4><p>單面山岩石 · 遠眺龜山島</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section cta-section">
+  <div class="container">
+    <div class="ornament">BOOK NOW</div>
+    <h2>
+      <span class="it">Leave Everything to Us</span>
+      你只要來，<br /><span class="hl">我們幫你全部安排好</span>
+    </h2>
+    <p>從住宿到行程，一次幫你搞定 · 專人服務 · 行程彈性 · 安心出發</p>
+    <div class="cta-row">
+      <a href="tel:0939021788" class="btn btn-primary">📞 立 即 預 約</a>
+      <a href="https://line.me/" class="btn btn-line">💬 加 LINE 詢問</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer" id="contact">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">騏驊珍琚電梯民宿</div>
+        <div class="footer-brand-en">CHI-HUA · TOUCHENG B&amp;B</div>
+        <p>頭城最舒適的木質電梯民宿，包棟首選，團體最愛。讓我們幫你安排一場不用煩惱的頭城之旅。</p>
+      </div>
+      <div>
+        <h4>CONTACT 聯絡</h4>
+        <div class="contact-line">
+          <div class="ic">◎</div>
+          <div>宜蘭縣頭城鎮文化路323號<br /><small style="opacity:.65;">（近烏石港・外澳沙灘）</small></div>
+        </div>
+        <div class="contact-line">
+          <div class="ic">☎</div>
+          <a href="tel:0939021788">0939-021788</a>
+        </div>
+        <div class="contact-line">
+          <div class="ic">✉</div>
+          <a href="https://line.me/">LINE 線上諮詢</a>
+        </div>
+      </div>
+      <div>
+        <h4>PACKAGES 行程</h4>
+        <a href="#plans">經典款 · 賞鯨</a>
+        <a href="#plans">升級款 · 海陸空</a>
+        <a href="#plans">衝浪款 · 熱血</a>
+        <a href="#plans">親子款 · 輕鬆</a>
+      </div>
+      <div>
+        <h4>BOOK NOW 預約</h4>
+        <p style="opacity:.85; margin-bottom: 16px;">假日房間很快滿，<br />建議提早預訂</p>
+        <a href="tel:0939021788" class="btn btn-primary" style="padding:13px 26px; font-size:13px; letter-spacing:2px;">📞 馬上預約</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 騏驊珍琚電梯民宿 · TOUCHENG · YILAN · ALL RIGHTS RESERVED
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-cta-bar">
+  <a href="tel:0939021788" class="btn btn-primary">📞 立即預約</a>
+  <a href="https://line.me/" class="btn btn-line">💬 LINE 詢問</a>
+</div>
+
+<script>
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.style.opacity = 1;
+      e.target.style.transform = 'translateY(0)';
+      io.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1 });
+
+document.querySelectorAll('.section .plan-card, .section .exp-card, .section .room-card, .section .around-card, .bnb-text, .bnb-images').forEach(el => {
+  el.style.opacity = 0;
+  el.style.transform = 'translateY(28px)';
+  el.style.transition = 'opacity .8s ease, transform .8s ease';
+  io.observe(el);
+});
+
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', (e) => {
+    const id = a.getAttribute('href');
+    if (id.length > 1) {
+      const t = document.querySelector(id);
+      if (t) {
+        e.preventDefault();
+        t.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
+  });
+});
+</script>
+
+</body>
+</html>
